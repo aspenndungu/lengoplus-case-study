@@ -6,13 +6,24 @@ Built for a Kenyan property company and delivered in November 2026 by [Leon Ndun
 
 ![Lengoplus home page](screenshots/01-home.jpg)
 
+## Try the demo
+
+Both demos run on sample listings and sample people. Sign-in is simulated: "Continue with Google" opens a page where you pick the **staff dashboard** or the **partner workspace**. Nothing you do is saved, and WhatsApp buttons don't send anything.
+
+| Design | Link |
+|---|---|
+| **Refined** (final, minimal) | [lengoplus-demo.vercel.app](https://lengoplus-demo.vercel.app) |
+| **Classic** (earlier, bold and dark) | [lengoplus-classic.vercel.app](https://lengoplus-classic.vercel.app) |
+
+---
+
 | | |
 |---|---|
 | **Role** | Product design, architecture, build and QA |
 | **Stack** | Next.js 15 · React 19 · Tailwind CSS 4 · Supabase (Postgres, Auth, Storage) · Docker · Nginx |
 | **Size** | 68 pages · 60 API routes · 134 database migrations · 84 test scripts |
 | **Users** | Buyers and renters, agents, agencies, owners and developers, staff reviewers, admins |
-| **Status** | Delivered and demo-ready (Nov 2026). Not currently live. Source code is private. |
+| **Status** | Delivered Nov 2026. The production site is offline; the demos below run on sample data. Source code is private. |
 
 ---
 
